@@ -15,6 +15,6 @@
 - click on **START**.
 - Now the firmware will be flashed to the Speed Checker. When the firmware flashing was successful you see **FINISH**.
 
-
-#### Source :
+<br><br><br>
+#### Original Source :
 - [Installation using the official GUI tool (ESP8266)](https://github.com/Aircoookie/WLED/wiki/Installation-using-the-official-GUI-tool-(ESP8266))
