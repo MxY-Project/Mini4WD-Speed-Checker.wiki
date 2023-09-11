@@ -1,7 +1,8 @@
 - Download the firmware bin file from the [relase page](https://github.com/MxY-Project/Mini4WD-Speed-Checker/releases). This file looks something like this `MINI4WD_SPEED_CHECKER_vX.X.bin`. 
 - Download `Flash Download Tools` from [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools),
 - After downloading the file, unzip it and install `flash_download_tool_X.X.X.exe` file by clicking on the first `...` button,
-- Connect **Speed Checker** to Computer via **USB Firmware Flasher**,
+- Connect **Speed Checker** to Computer via **USB Firmware Flasher**,<br>
+<img src='https://raw.githubusercontent.com/MxY-Project/Mini4WD-Speed-Checker/main/Resource/pic2.jpg' width = 200></img>
 - Under the `SPIDownload` section select the `MINI4WD_SPEED_CHECKER_vX.X.bin`, 
 - In the Textfield next to the "`@`" char put in this address: `0x0`,
 - Than make sure that the file **is checked** (click on the checkbox),
