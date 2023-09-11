@@ -10,7 +10,7 @@
 - Set **SPI Speed** to `80Mhz`,
 - Select the **COM Port** of your Speed Checker USB Flasher (usually it's not COM1),
 - **BAUD** can be set to `921600`,
-- Verify that everything looks like the two picture below,<br>
+- Verify that everything looks like the picture below,<br>
 <img src='https://raw.githubusercontent.com/MxY-Project/Mini4WD-Speed-Checker/main/Resource/pic1.png' width = 300></img>
 - click on **START**.
 - Now the firmware will be flashed to the Speed Checker. When the firmware flashing was successful you see **FINISH**.
